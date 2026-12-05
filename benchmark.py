@@ -2,10 +2,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from src.evaluate.benchmarking import create_single_passage_map, create_z_corridor_map, create_bug_trap_map
+from src.evaluate.benchmarking import create_single_passage_map, create_z_corridor_map, create_bug_trap_map, \
+    create_single_passage_map_3d, create_z_corridor_map_3d, create_bug_trap_map_3d
 from src.samplers import GaussianValidStateSampler, BridgeTestValidStateSampler
 from src.core.graph import NodeGraph
-from src.core.prm import PRM2D
+from src.core.prm import PRM2D, PRM3D
 from src.samplers.uniform import UniformValidStateSampler
 
 NUM_RUNS = 100  # change this one
@@ -16,9 +17,9 @@ K_NEIGHBORS = 15
 BRIDGE_UNIFORM_PROB = 0.15
 
 MAPS = {
-    "Single Passage": create_single_passage_map,
-    "Z-Corridor": create_z_corridor_map,
-    "Bug Trap": create_bug_trap_map,
+    "Single Passage": create_single_passage_map_3d,
+    "Z-Corridor": create_z_corridor_map_3d,
+    "Bug Trap": create_bug_trap_map_3d,
 }
 SAMPLERS = ["Uniform", "Gaussian", "Bridge"]
 
@@ -50,7 +51,7 @@ if __name__ == "__main__":
                     si = env.create_space_information()
                     sampler = get_sampler(sampler_name, si)
 
-                    prm = PRM2D(
+                    prm = PRM3D(
                         si,
                         NodeGraph(),
                         start,

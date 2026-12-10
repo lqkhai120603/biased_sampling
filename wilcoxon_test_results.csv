@@ -1,0 +1,37 @@
+Scope,Metric,Comparison,Total Pairs (N),Non-Zero Pairs (n),Bridge Wins,Ties,Bridge Losses,Wilcoxon W,p-value,Significant (p < 0.05)
+All (2D + 3D),Success Rate (%),Bridge vs. Uniform,27,13,13,14,0,0.0,0.0014737808438751421,Yes
+All (2D + 3D),Success Rate (%),Bridge vs. Gaussian,27,11,11,16,0,0.0,0.0033456181158508813,Yes
+All (2D + 3D),Success Rate (%),Bridge vs. Obstacle,27,14,14,13,0,0.0,0.000978706525317055,Yes
+All (2D + 3D),Success Rate (%),Bridge vs. CVAE,27,15,15,12,0,0.0,0.0006549583433856954,Yes
+All (2D + 3D),Avg Collision Checks,Bridge vs. Uniform,27,27,25,0,2,10.0,6.407499313354492e-07,Yes
+All (2D + 3D),Avg Collision Checks,Bridge vs. Gaussian,27,27,21,0,6,34.0,5.488097667694092e-05,Yes
+All (2D + 3D),Avg Collision Checks,Bridge vs. Obstacle,27,26,25,1,1,4.5,1.4040350672517677e-05,Yes
+All (2D + 3D),Avg Collision Checks,Bridge vs. CVAE,27,27,26,0,1,3.0,7.450580596923828e-08,Yes
+All (2D + 3D),Avg Time (ms),Bridge vs. Uniform,27,27,18,0,9,76.0,0.0054652392864227295,Yes
+All (2D + 3D),Avg Time (ms),Bridge vs. Gaussian,27,27,12,0,15,164.0,0.5619325190782547,No
+All (2D + 3D),Avg Time (ms),Bridge vs. Obstacle,27,27,22,0,5,34.0,5.488097667694092e-05,Yes
+All (2D + 3D),Avg Time (ms),Bridge vs. CVAE,27,27,24,0,3,10.0,6.407499313354492e-07,Yes
+2D Only,Success Rate (%),Bridge vs. Uniform,15,7,7,8,0,0.0,0.017960477526078766,Yes
+2D Only,Success Rate (%),Bridge vs. Gaussian,15,5,5,10,0,0.0,0.043114446783075355,Yes
+2D Only,Success Rate (%),Bridge vs. Obstacle,15,8,8,7,0,0.0,0.011616044899262472,Yes
+2D Only,Success Rate (%),Bridge vs. CVAE,15,9,9,6,0,0.0,0.007685794055213263,Yes
+2D Only,Avg Collision Checks,Bridge vs. Uniform,15,15,13,0,2,7.0,0.00115966796875,Yes
+2D Only,Avg Collision Checks,Bridge vs. Gaussian,15,15,11,0,4,15.0,0.00836181640625,Yes
+2D Only,Avg Collision Checks,Bridge vs. Obstacle,15,14,13,1,1,3.0,0.001887179308509098,Yes
+2D Only,Avg Collision Checks,Bridge vs. CVAE,15,15,14,0,1,2.0,0.00018310546875,Yes
+2D Only,Avg Time (ms),Bridge vs. Uniform,15,15,10,0,5,24.0,0.041259765625,Yes
+2D Only,Avg Time (ms),Bridge vs. Gaussian,15,15,6,0,9,56.0,0.846923828125,No
+2D Only,Avg Time (ms),Bridge vs. Obstacle,15,15,12,0,3,12.0,0.0042724609375,Yes
+2D Only,Avg Time (ms),Bridge vs. CVAE,15,15,13,0,2,4.0,0.00042724609375,Yes
+3D Only,Success Rate (%),Bridge vs. Uniform,12,6,6,6,0,0.0,0.03125,Yes
+3D Only,Success Rate (%),Bridge vs. Gaussian,12,6,6,6,0,0.0,0.03125,Yes
+3D Only,Success Rate (%),Bridge vs. Obstacle,12,6,6,6,0,0.0,0.03125,Yes
+3D Only,Success Rate (%),Bridge vs. CVAE,12,6,6,6,0,0.0,0.03125,Yes
+3D Only,Avg Collision Checks,Bridge vs. Uniform,12,12,12,0,0,0.0,0.00048828125,Yes
+3D Only,Avg Collision Checks,Bridge vs. Gaussian,12,12,10,0,2,5.0,0.0048828125,Yes
+3D Only,Avg Collision Checks,Bridge vs. Obstacle,12,12,12,0,0,0.0,0.00048828125,Yes
+3D Only,Avg Collision Checks,Bridge vs. CVAE,12,12,12,0,0,0.0,0.00048828125,Yes
+3D Only,Avg Time (ms),Bridge vs. Uniform,12,12,8,0,4,15.0,0.06396484375,No
+3D Only,Avg Time (ms),Bridge vs. Gaussian,12,12,6,0,6,32.0,0.6220703125,No
+3D Only,Avg Time (ms),Bridge vs. Obstacle,12,12,10,0,2,6.0,0.0068359375,Yes
+3D Only,Avg Time (ms),Bridge vs. CVAE,12,12,11,0,1,2.0,0.00146484375,Yes

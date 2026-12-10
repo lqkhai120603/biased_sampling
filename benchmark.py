@@ -10,9 +10,9 @@ from src.core.prm import PRM2D, PRM3D
 from src.samplers.uniform import UniformValidStateSampler
 
 NUM_RUNS = 100  # change this one
-MAP_SIZE = 20.0
-WIDTHS = [2.0, 1.0, 0.5, 0.25, 0.1]
-SAMPLE_NUM = 2000
+MAP_SIZE = 10.0
+WIDTHS = [2.0, 1.0, 0.5, 0.25]
+SAMPLE_NUM = 4000
 K_NEIGHBORS = 15
 BRIDGE_UNIFORM_PROB = 0.15
 

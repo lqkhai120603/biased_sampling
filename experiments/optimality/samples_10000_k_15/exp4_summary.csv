@@ -1,0 +1,3 @@
+sampler,runs,success_rate_percent,mean_path_length,mean_optimality_gap_percent,visibility_lower_bound
+Uniform,10,100.0,15.240964178495792,23.541686155969654,12.336697557498354
+Bridge-test,10,100.0,15.614936896502687,26.57307049739407,12.336697557498354

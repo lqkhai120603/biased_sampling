@@ -94,6 +94,3 @@ gen
 # Virtual environment
 .venv
 venv
-
-# Experiments
-experiments/*

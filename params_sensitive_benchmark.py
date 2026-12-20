@@ -1,9 +1,9 @@
 import numpy as np
 import pandas as pd
 
-from core import NodeGraph, PRM2D
-from evaluate.benchmarking import create_bug_trap_map
-from samplers import BridgeTestValidStateSampler
+from src.core import NodeGraph, PRM2D
+from src.evaluate.benchmarking import create_bug_trap_map
+from src.samplers import BridgeTestValidStateSampler
 
 NUM_RUNS = 50
 MAP_SIZE = 20.0

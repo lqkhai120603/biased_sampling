@@ -6,8 +6,8 @@ from matplotlib.collections import LineCollection
 from matplotlib.patches import Polygon as MplPolygon
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 
-from core import Environment2D, State
-from core.env import Environment3D
+from src.core import Environment2D, State
+from src.core.env import Environment3D
 
 
 def visualize_prm(env, graph, q_start, q_goal, path=None, title="PRM Roadmap", save_path=None):

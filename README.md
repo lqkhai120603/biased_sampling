@@ -67,3 +67,34 @@ This repository implements the Probabilistic Roadmap (PRM) algorithm and compare
 - [x] Write a script to export benchmark results to CSV format.
 - [x] Write a visualization script (`matplotlib`/`seaborn`) to render the 2D map and the generated roadmaps.
 - [x] Generate statistical plots comparing Uniform, Heuristic, and CVAE samplers based on runtime and collision checks.
+
+
+## Experiment Recreation
+
+### Benchmarking
+```bash
+python benchmark.py
+```
+
+### Empirical Validation
+```bash
+python experiments.py -exp empirical --nodes 5 10 25 50 100 250 500 1000 2500 5000 10000 --runs 10 --k 15 --output-dir ./experiments/empirical/k_15
+```
+
+### Optimality Gap
+
+```bash
+python experiments.py -exp optimality --runs 10 --samples 10000 --k 15 --output_dir ./experiments/optimality/samples_10000_k_15
+```
+
+### Parameter Sensitivity
+
+```bash
+python params_sensitivie_benchmark.py
+```
+
+### Wilcoxon Test
+
+```bash
+python wilcoxon_test.py
+```
